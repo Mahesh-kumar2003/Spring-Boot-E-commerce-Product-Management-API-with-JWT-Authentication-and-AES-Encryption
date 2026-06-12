@@ -1,0 +1,23 @@
+server:
+  port: 8081
+
+spring:
+  application:
+    name: ecommerce-project
+
+  datasource:
+    driver-class-name: com.mysql.cj.jdbc.Driver
+    url: jdbc:mysql://52.66.219.197:3307/product
+    username: mahesh
+    password: root
+
+  jpa:
+    hibernate:
+      ddl-auto: update
+    show-sql: true
+    generate-ddl: true
+
+jwt:
+  secret: YourSuperSecretKeyThatIsAtLeast256BitsLongForHS256AlgorithmSecurity12345
+  expiration: 86400000
+  refresh-expiration: 604800000
